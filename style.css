@@ -1,0 +1,158 @@
+ *{
+    margin: 0%;
+    padding: 0%;
+}
+
+/* all the position in css are by default static
+ .div1{
+    position: static;
+    top:10px; 
+
+ =>     relative in which a box can move with their positon not form top not right not left not bottom
+ .div2{
+    position: relative;
+    top: 20px; 
+    =>  absolute in which the element move from the top of the web site  
+ .div3{
+   position: absolute;
+    top:10px; 
+   right: 10px; 
+
+ => fixed in which they fixed in at that same position  in which you can scroll but they can move
+ .div4{
+    position: fixed;
+    left: 10px;
+} 
+
+ =>  sticky in which when the elemnt see so the which at that position */
+
+
+
+
+
+/* =>  for upload a photo in your background and also adjust the sze of the image
+ .div1{
+    background-image: url("game.jpg");
+   background-size: cover;
+
+} */
+
+
+
+
+
+
+
+
+
+/* flex Box 
+ body{
+    text-align: center;
+ 
+}
+div{
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    border: 2px solid black;
+
+}
+#container{
+    
+
+    width: 700px;
+    height: 200px;
+    display: flex;
+    flex-direction: row-reverse;
+    =>  justify content are are used to move the all content middle , left , right - they are 6 types -flex-start/flex-end/space-between/space-evenly/centre
+     justify-content: center;  
+     align-items:center;
+}
+ */
+
+
+
+
+ /* @media  is help to use with the size of your web site px this is very imp concept of frontend developer
+ 
+ @media(width : 600px){
+    #box1{
+background-color: blue;
+    }
+ }
+ @media(min-width :200px)and(max-width:300px){            => we use both at that same time  
+   #box1{
+        background-color: blueviolet;
+    }
+} */
+
+
+
+
+/*animation is uesd to give some effect to your element in which we are animation property called 
+1:animation-name = in which your wirte your giving keyframes name
+2: animation-duration = in which you write a how what time take your animation can take 
+3: animation-timing-function == in which you write what types is your animation 
+4:animation-delay = in whichb you write after how many sec your animation work
+5:animation-iteration-count=n in which you write how many times your animation work
+6:animation-direction =  in which your write what direction you should move your element  
+  #box1{
+    width:  100px;
+    height: 100px;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    background-color: aquamarine;
+    border:2px solid black;
+   animation: myAnimation 1s ease-in 0s infinite; =>  'this is type you write all property of animation in  single line'
+    animation-duration: 3s;
+    animation-timing-function:steps(5);
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+ }
+ =>this is @keyframes= in which you give the styling of your animation at the starting of your animation and end of the animation
+ @keyframes myAnimation {
+  0%{
+        background-color: aquamarine;
+    }
+   50%{
+        background-color: rgb(163, 209, 10);
+        color: white;
+    } 
+    100%{
+        background-color: blue;
+        color:black
+    }
+ }*/
+
+ 
+
+
+
+
+ /* transition property : 
+ 1:transiton property = all; in which you allow all the property of transitions
+ 2:transition duration=  in your write how long your transition work
+ 3:transition-timing-function = in which you write what type of transition you gve to your element
+ 4: transition-delay = in which you write after how many sec your transitions will work
+ All the property write in single will be 
+ transition= trnsition-property trans-duration trans-timing-func  trans-delay*/
+
+
+
+
+
+/* transform in which you trnasform your element into 2d&3d form :
+  transform:rotate(how many in degree); in which they apply all the side of element 
+  transform:rotateX & Y & Z(how many in degree); you can seperate moving in X dirn, Y , Z
+  transform in scale in which you increase the width of your element in X  direction and Y
+  transform : scale(X , Y); element increase in both X dirn and Y
+  tranfrorm : scaleX(write hoe many times would you increasre your element in X)
+  tranfrorm : scaleY(write hoe many times would you increasre your element in Y)
+  transform in rotate in which you rotate your element in 
+  tranform: rotate(any deg you want ) 
+  tranform: rotateX(any deg you want X axis)
+  tranform: rotateY(any deg you want Yaxis)
+  transform in skew in you element are stright
+  tranform:skew(any deg you want ) */
+
